@@ -31,6 +31,15 @@ The project uses a structured workbook and database containing:
 
 ---
 
+### Dataset Files
+
+The complete raw dataset and Excel analysis workbook are available through Google Drive.
+
+- **Raw Dataset (CSV):** Original insurance dataset.
+- **Excel Analysis Workbook:** Contains raw data, cleaned data, formula analysis, PivotTable analysis, and dashboard.
+
+[Access Dataset and Excel Workbook – Google Drive]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/drive/folders/1CraU9t3ivMZMc1KmA0UrAVAlS89IGl5l?usp=sharing))
+
 ## 🔄 Project Workflow
 
 ### 1. Excel-Based Exploration & Summaries
