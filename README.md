@@ -89,6 +89,6 @@ Insurance-Agency-Performance-Analysis/
 |   └── Insurance_Agency_Performance_Dashboard_page(2).png
 │
 ├── reports/
-│   └── Insurance_Agency_Business_Analysis_Findings_and_Recommendations.docx
+│   └── Insurance_Agency_Business_Analysis_Findings_and_Recommendations.pdf
 │
 └── README.md
